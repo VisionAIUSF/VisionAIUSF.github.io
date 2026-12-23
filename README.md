@@ -1,2 +1,2 @@
 # VisionAIUSF.github.io
-Contains pre-prints from the Intelligent Systems Lab and the lab director's CV
+Contains technical reports from the Intelligent Systems Lab and the lab director's CV
